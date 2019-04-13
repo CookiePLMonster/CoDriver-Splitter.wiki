@@ -11,6 +11,7 @@ If you own any of the games marked with _:grey_question: Not tested_, you can he
 | **DiRT Rally 2.0** | :heavy_check_mark: Yes | No | Sounds faintly audible <br>through headphones with <br>an in-car camera | 64-bit | 2.7, 2.8, 2.9 |
 | **DiRT 4** | :heavy_check_mark: Yes | No | | 64-bit | 2.7, 2.8, 2.9 |
 | **DiRT Rally** | :heavy_check_mark: Yes | No | | 32-bit | 2.7, 2.8 |
+| **DiRT Showdown** | :x: No | | Not using XAudio2 |
 | **DiRT 3<br>and older** | :x: No | | Not using XAudio2 |
 
 
