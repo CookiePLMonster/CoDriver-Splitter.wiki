@@ -6,9 +6,9 @@ If you own any of the games marked with _:grey_question: Not tested_, you can he
 
 # DiRT Series
 
-| Game | Compatible? | Registry changes<br>required? | Notes | Plugin version | XAudio version | 
+| Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
 | ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
-| **DiRT Rally 2.0** | :heavy_check_mark: Yes | No | Sounds faintly audible <br>through headphones with <br>an in-car camera | 64-bit | 2.7, 2.8, 2.9 |
+| **DiRT Rally 2.0** | :heavy_check_mark: Yes | No | Sounds faintly audible through headphones with an in-car camera | 64-bit | 2.7, 2.8, 2.9 |
 | **DiRT 4** | :heavy_check_mark: Yes | No | | 64-bit | 2.7, 2.8, 2.9 |
 | **DiRT Rally** | :heavy_check_mark: Yes | No | | 32-bit | 2.7, 2.8 |
 | **DiRT Showdown** | :x: No | | Not using XAudio2 |
@@ -17,22 +17,22 @@ If you own any of the games marked with _:grey_question: Not tested_, you can he
 
 # GRID Series
 
-| Game | Compatible? | Registry changes<br>required? | Notes | Plugin version | XAudio version | 
+| Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
 | ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
-| **GRID Autosport** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible <br>through headphones with <br>external cameras | 32-bit | 2.7 |
-| **GRID 2** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible <br>through headphones | 32-bit | 2.7 |
+| **GRID Autosport** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones with external cameras | 32-bit | 2.7 |
+| **GRID 2** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones | 32-bit | 2.7 |
 | **GRID** | :x: No | | Not using XAudio2 |
 
 
 # F1 Series
 
-| Game | Compatible? | Registry changes<br>required? | Notes | Plugin version | XAudio version | 
+| Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
 | ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
-| **F1 2018** | :grey_question: Not tested | | | 64-bit |
+| **F1 2018** | :x: No (Not needed) | | Can be set up in game via a *Radio Output Device* option |
 | **F1 2017** | :grey_question: Not tested | | | 64-bit |
-| **F1 2016** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible <br>through headphones | 64-bit | 2.7 |
-| **F1 2015** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible <br>through headphones | 64-bit | 2.7 |
-| **F1 2014** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible <br>through headphones | 32-bit | 2.7 |
+| **F1 2016** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones | 64-bit | 2.7 |
+| **F1 2015** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones | 64-bit | 2.7 |
+| **F1 2014** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones | 32-bit | 2.7 |
 | **F1 2013** | :grey_question: Not tested | | | 32-bit |
 | **F1 Race Stars** | :x: No | | Not using XAudio2 |
 | **F1 2012 and older** | :x: No | | Not using XAudio2 |
