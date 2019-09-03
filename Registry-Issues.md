@@ -33,7 +33,7 @@ Do the following:
   * It must be spelled exactly as listed above (including curly braces). I recommend copying/pasting from this page.
 * The CLSID key needs a subkey named `InprocServer32`
   * If the subkey doesn't already exist then you must create it
-* Change the `(Default)` value of `InprocServer32` to `XAudio2.dll`
+* Change the `(Default)` value of `InprocServer32` to `XAudio2_7.dll`
 
 # Reasoning
 
