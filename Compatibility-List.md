@@ -4,6 +4,12 @@ For instructions on how to make registry changes for games which need them, see 
 
 If you own any of the games marked with _:grey_question: Not tested_, you can help improve this list by testing if **Co-Driver Splitter** works with those games as expected!
 
+# WRC Series
+
+| Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
+| ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
+| **EA Sports WRC** | :x: No | | Doesn't play the co-driver pace notes through the center channel |
+
 # DiRT Series
 
 | Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
@@ -19,6 +25,7 @@ If you own any of the games marked with _:grey_question: Not tested_, you can he
 
 | Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
 | ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
+| **GRID Legends** | :grey_question: Not tested | | | 64-bit |
 | **GRID (2019)** | :grey_question: Not tested | | | 64-bit |
 | **GRID Autosport** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones with external cameras | 32-bit | 2.7 |
 | **GRID 2** | :heavy_check_mark: Yes  | Yes | Sounds faintly audible through headphones | 32-bit | 2.7 |
@@ -29,6 +36,10 @@ If you own any of the games marked with _:grey_question: Not tested_, you can he
 
 | Game | Compatible? | Registry changes required? | Notes | Plugin version | XAudio version | 
 | ---- | ----------- | ----------------------------- | ----- | -------------- | -------------- |
+| **F1 2023** | :grey_question: Not tested | | | 64-bit |
+| **F1 2022** | :grey_question: Not tested | | | 64-bit |
+| **F1 2021** | :grey_question: Not tested | | | 64-bit |
+| **F1 2020** | :grey_question: Not tested | | | 64-bit |
 | **F1 2019** | :grey_question: Not tested | | | 64-bit |
 | **F1 2018** | :x: No (Not needed) | | Can be set up in game via a *Radio Output Device* option |
 | **F1 2017** | :grey_question: Not tested | | | 64-bit |
